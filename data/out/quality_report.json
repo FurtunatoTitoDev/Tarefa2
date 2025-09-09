@@ -1,0 +1,56 @@
+{
+    "timestamp": "2025-09-09T15:21:15.681080",
+    "assignment_signature": "SPX-ETL-2025-IdrA",
+    "summary": {
+        "dim_core": {
+            "total_records": 83,
+            "clean_records": 83,
+            "rejected_records": 0,
+            "rejection_rate": 0.0
+        },
+        "dim_rocket": {
+            "total_records": 4,
+            "clean_records": 4,
+            "rejected_records": 0,
+            "rejection_rate": 0.0
+        },
+        "dim_launchpad": {
+            "total_records": 6,
+            "clean_records": 6,
+            "rejected_records": 0,
+            "rejection_rate": 0.0
+        },
+        "dim_payload": {
+            "total_records": 216,
+            "clean_records": 216,
+            "rejected_records": 0,
+            "rejection_rate": 0.0
+        },
+        "fact_launches": {
+            "total_records": 187,
+            "clean_records": 187,
+            "rejected_records": 0,
+            "rejection_rate": 0.0
+        },
+        "bridge_launch_payload": {
+            "total_records": 216,
+            "clean_records": 216,
+            "rejected_records": 0,
+            "rejection_rate": 0.0
+        },
+        "bridge_launch_core": {
+            "total_records": 36,
+            "clean_records": 36,
+            "rejected_records": 0,
+            "rejection_rate": 0.0
+        }
+    },
+    "anomalies": {
+        "2016-09": {
+            "monthly_rate": 0.0,
+            "rolling_mean": 0.9583333333333334,
+            "rolling_std_dev": 0.19982631347136331,
+            "reason": "taxa de sucesso mensal > 3\u03c3 da m\u00e9dia m\u00f3vel de 24 meses"
+        }
+    }
+}
